@@ -81,7 +81,7 @@ node --test tests/server.cjs tests/client-luna.cjs
 
 ## Лицензия
 
-Лицензия пока не выбрана.
+Исходный код и материалы этой публичной копии распространяются по [лицензии MIT](LICENSE). Copyright (c) 2026 PsychoCatZ.
 
 
 ## Контрольная версия 0.1.0
